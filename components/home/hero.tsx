@@ -55,12 +55,11 @@ export function Hero() {
         </div>
 
         {/* Trust indicators */}
-        {/* TODO: verify with client (collaborations, years of experience) */}
+        {/* TODO: verify with client */}
         <ul className="text-muted-foreground mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm">
           {[
             "Zváranie nerezu aj ocele",
             "Práca podľa výkresovej dokumentácie",
-            "Spolupráca s IMC a Red Bull",
             "Montáž priamo na mieste",
           ].map((item) => (
             <li key={item} className="flex items-center gap-2">
